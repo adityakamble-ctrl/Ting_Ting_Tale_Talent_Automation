@@ -39,7 +39,7 @@ from typing import List, Optional
 
 # Add project root to sys.path for standalone execution
 project_root = os.path.abspath(
-    os.path.join(os.path.dirname(__file__), "..", "..", "..")
+    os.path.join(os.path.dirname(__file__), "..")
 )
 if project_root not in sys.path:
     sys.path.insert(0, project_root)
